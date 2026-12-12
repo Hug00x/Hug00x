@@ -14,53 +14,52 @@
 
 </div>
 
-## 01. About me
+## <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=1&pause=1000&color=4ADE80&repeat=false&vCenter=true&width=300&height=32&lines=01.+About+me" alt="01. About me"/>
 
-Computer Science and Engineering Master's student at the University of Beira Interior (UBI), Portugal, with an interest in software development and technology.
+I'm currently pursuing a Master's degree in Computer Science and Engineering at the University of Beira Interior (UBI), specializing in Virtualization and Cybersecurity.
 
-## 02. Tech stack
+I'm particularly interested in cybersecurity and computer networking, while also enjoying the creative side of software development. I have experience developing virtual reality applications and enjoy building games and mobile applications.
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+I'm always looking to explore new technologies and turn ideas into practical projects.
 
-<h4>Programming Languages</h4>
+## <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=1&pause=1000&color=4ADE80&repeat=false&vCenter=true&width=300&height=32&lines=02.+Tech+stack" alt="02. Tech stack"/>
+
+#### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,dart,py&theme=dark" height="40" alt="Programming Languages"/>
 
-<h4>Frontend Development</h4>
+#### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="40" alt="Frontend Development"/>
 
-<h4>Backend Development</h4>
+#### Backend Development
 
 <img src="https://skillicons.dev/icons?i=nodejs,nestjs&theme=dark" height="40" alt="Backend Development"/>
 
-<h4>Mobile App Development</h4>
+#### Mobile Development
 
-<img src="https://skillicons.dev/icons?i=androidstudio,flutter&theme=dark" height="40" alt="Mobile App Development"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,flutter&theme=dark" height="40" alt="Mobile Development"/>
 
-<h4>Databases</h4>
+#### Databases
 
 <img src="https://skillicons.dev/icons?i=supabase,mysql,mongodb&theme=dark" height="40" alt="Databases"/>
 
-<h4>DevOps</h4>
+#### DevOps
 
 <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="40" alt="DevOps"/>
 
-<h4>Game Engines</h4>
+#### Game Engines
 
 <img src="https://skillicons.dev/icons?i=unity&theme=dark" height="40" alt="Game Engines"/>
 
-<h4>Other Tools</h4>
+#### Other Tools
 
 <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="40" alt="Other Tools"/>
 
-</td>
-<td width="42%" valign="top" align="center">
+## <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=1&pause=1000&color=4ADE80&repeat=false&vCenter=true&width=300&height=32&lines=03.+Top+Languages" alt="03. Top Languages"/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hug00x&theme=github_dark" alt="Top Languages by Repo"/>
+<div align="center">
 
-</td>
-</tr>
-</table>
+<img width="55%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hug00x&theme=github_dark" alt="Top Languages by Repo"/>
+
+</div>
